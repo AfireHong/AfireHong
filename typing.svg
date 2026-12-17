@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="56" viewBox="0 0 320 56" role="img" aria-labelledby="title">
+  <title id="title">search the future.</title>
+  <style>
+    text { fill: #24292f; font: 500 26px ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace }
+    rect { fill: #0969da }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #e6edf3 }
+      rect { fill: #58a6ff }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      text { transform-box: fill-box; animation: type 6s infinite }
+      g { animation: move 6s infinite }
+      rect { animation: blink 1s steps(2, jump-none) infinite }
+    }
+    @keyframes type {
+      0%, 7% { clip-path: inset(0 100% 0 0); animation-timing-function: steps(18) }
+      43%, 88% { clip-path: inset(0 0 0 0); animation-timing-function: steps(18) }
+      100% { clip-path: inset(0 100% 0 0) }
+    }
+    @keyframes move {
+      0%, 7% { transform: translateX(-288px); animation-timing-function: steps(18) }
+      43%, 88% { transform: translateX(0); animation-timing-function: steps(18) }
+      100% { transform: translateX(-288px) }
+    }
+    @keyframes blink { to { opacity: 0 } }
+  </style>
+  <text x="12" y="37" textLength="288" lengthAdjust="spacingAndGlyphs">search the future.</text>
+  <g><rect x="301" y="15" width="2.5" height="28" rx="1"/></g>
+</svg>
